@@ -12,5 +12,16 @@ A `Status` row can have a `StatusHitEffect` entry and a `StatusLoopVfx` entry. T
 ```
 
 ## Weapon
+Each weapon located in the `Items` sheet has a `ModelMain` and `ModelSub`. These are Quads which represent the model ids and variant for that weapon (and, if `ModelSub` is not `0`, the sub-item such as astrologian's card holder).
+```
+Gear (non-weapon):
+    Main [Id, Variant, -, -] / Sub [-,-,-,-]
+Weapon:
+    Main [Id, Variant, Secondary Id, -] / Sub [Id, Variant, Secondary Id, -]
+```
+Whether a weapon has a VFX is determined by an `.imc` file, the path of which is:
+```
+"chara/weapon/w{Id}/obj/body/b{Variant}/b{Id}.imc";
+```
 
 ## Action
