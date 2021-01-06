@@ -1,4 +1,4 @@
-Welcome to the VFXEditor wiki! For installation instructions, see the [README](https://github.com/mkaminsky11/Dalamud-VFXEditor). For a list of pages, see the sidebar.
+Welcome to the VFXEditor wiki! For installation instructions, see the [README](https://github.com/0ceal0t/Dalamud-VFXEditor). For a list of pages, see the sidebar.
 
 ## Useful Tools
 * [Godbert](https://github.com/ufx/SaintCoinach/releases) - view data sheets
