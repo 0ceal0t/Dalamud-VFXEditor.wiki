@@ -4,6 +4,8 @@ These are global settings applied to the entire vfx. Parameters such as `Revised
 Also of note are the `DrawLayer` parameter, which controls when the vfx is drawn (such as `BeforeSky` or `BeforeCloud`), and the `Clipbox` settings.
 
 ## [Scheduler](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Scheduler/AVFXSchedule.cs)
+Every VFX has exactly 1 Scheduler.
+
 Schedulers control when Timelines are started, and have 2 components: a list of items, and a list of triggers. A scheduler can have an arbitrary number of items, but must have 12 triggers. Both items and triggers follow the same [format](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Scheduler/AVFXScheduleSubItem.cs):
 ```
 bool Enabled
@@ -12,14 +14,25 @@ int TimelineIndex
 ```
 What the triggers represent is not understood, but they are probably each for a specific type of action, such as sheathing a weapon, getting hit, etc. Unused triggers have `TimelineIndex = -1`.
 
-Items function like triggers, but will start automatically without any additional input. If you are having trouble viewing a vfx, such as one which was originally used for a cutscene, it can often be useful to disable all the triggers, and instead exclusively use items.
+Items function like triggers, but will start automatically without any additional input. If you are having trouble viewing a vfx, such as one which was originally used for a cutscene, it can often be useful to disable all the triggers, and instead exclusively use items to start timelines.
 
-## Timeline
+## [Timeline](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Timeline/AVFXTimeline.cs)
 A timeline consists of a list of items, and a list of clips. Items represent the creation of an emitter, while clips represent other actions, such as deleting particles. Although clips are not well understood, the are probably used for things such as hiding a vfx when a weapon is sheathed.
 
 Clips must be triggered from items using the `ClipNumber` parameter. Usually, items which trigger clips will have `EmitterIndex = -1`. Items are also where emitters are attached to binders and effectors using `BinderIndex`, `EmitterIndex`, and `EffectorIndex`. Items which were originally used for a cutscene or background will usually have `BinderIndex = -1`, which will cause them to not be rendered on player characters, so creating a binder and setting `BinderIndex = 0` can fix this.
 
-## Emitter
+## [Emitter](https://github.com/0ceal0t/Dalamud-VFXEditor/tree/main/AVFXLib/Models/Emitter)
+Emitters, as their name suggests, emit objects (either other emitters, or particles). They are triggered through timeline items, and can be moved in 3D space just like any other object. Unlike particles, emitters themselves are not visible.
+
+When an emitter creates another object, it can influence the properties of its child (such as color, scale, or position). Whether or not an emitter will influence its children is determined by parameters such as `InfluenceCoordScale`.
+
+There are several types of emitters:
+* Point
+* Cone
+* Cone Model (like a cone, but is subdivided across its axes)
+* Sphere
+* Sphere Model
+* Model (any model, where objects can be emitted on its vertices)
 
 ## Particle
 
