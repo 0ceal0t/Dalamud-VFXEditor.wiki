@@ -21,7 +21,7 @@ A timeline consists of a list of items, and a list of clips. Items represent the
 
 Clips must be triggered from items using the `ClipNumber` parameter. Usually, items which trigger clips will have `EmitterIndex = -1`. Items are also where emitters are attached to binders and effectors using `BinderIndex`, `EmitterIndex`, and `EffectorIndex`. Items which were originally used for a cutscene or background will usually have `BinderIndex = -1`, which will cause them to not be rendered on player characters, so creating a binder and setting `BinderIndex = 0` can fix this.
 
-## [Emitter](https://github.com/0ceal0t/Dalamud-VFXEditor/tree/main/AVFXLib/Models/Emitter)
+## [Emitter](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Emitter/AVFXEmitter.cs)
 Emitters, as their name suggests, emit objects (either other emitters, or particles). They are triggered through timeline items, and can be moved in 3D space just like any other object. Unlike particles, emitters themselves are not visible.
 
 When an emitter creates another object, it can influence the properties of its child (such as color, scale, or position). Whether or not an emitter will influence its children is determined by parameters such as `InfluenceCoordScale`.
@@ -34,7 +34,11 @@ There are several types of emitters:
 * Sphere Model
 * Model (any model, where objects can be emitted on its vertices)
 
-## Particle
+### Note: the `Life` Attribute
+`Life` controls how long a particle lives, and can be somewhat counter-intuitive. `Life = -1` means that the emitter lives forever, so it's animations will only trigger once. If you want an emitter to continuously loop (that is, die and get re-created), set it a value greater than `-1`.
+
+## [Particle](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Particle/AVFXParticle.cs)
+Particles are the visible component of a VFX, and are created exclusively by emitters.
 
 ## Effector
 
