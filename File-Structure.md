@@ -57,7 +57,8 @@ There are several types of particles:
 
 Particles can have textures mapped onto them using several different types of nodes (covered later). 
 
-### Simple Animations
+### [Simple Animations](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Particle/AVFXParticleSimple.cs)
+Sometimes, a particle does not require complex animations, and can use the `SimpleAnimations` node instead (in order for it to work, the `SimpleAnimationsEnabled`([here](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Particle/AVFXParticle.cs#L47]) attribute must be set to `True`. This is often used for `Powder` particles, which often have very basic animations due to their size and number.
 
 ### Textures
 
