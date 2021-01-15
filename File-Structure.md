@@ -34,11 +34,34 @@ There are several types of emitters:
 * Sphere Model
 * Model (any model, where objects can be emitted on its vertices)
 
-### Note: the `Life` Attribute
+### The "Life" Attribute
 `Life` controls how long a particle lives, and can be somewhat counter-intuitive. `Life = -1` means that the emitter lives forever, so it's animations will only trigger once. If you want an emitter to continuously loop (that is, die and get re-created), set it a value greater than `-1`.
 
 ## [Particle](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Particle/AVFXParticle.cs)
-Particles are the visible component of a VFX, and are created exclusively by emitters.
+Particles are the visible component of a VFX, and are created exclusively by emitters. They are similar to emitters in that they can be positioned in 3D space.
+
+There are several types of particles:
+* Decal
+* Decal Ring
+* Disc
+* Laser
+* Light Model
+* Line
+* Model
+* Parameter
+* Polygon
+* Polyline (line made of [triangles](https://www.codeproject.com/Articles/226569/Drawing-polylines-by-tessellation))
+* Powder (used for small particles, such as the dust which some weapons create)
+* Windmill
+* Quad (a 1x1 square)
+
+Particles can have textures mapped onto them using several different types of nodes (covered later). 
+
+### Simple Animations
+
+### Textures
+
+### UV Sets
 
 ## Effector
 
