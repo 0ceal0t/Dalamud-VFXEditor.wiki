@@ -60,11 +60,23 @@ Particles can have textures mapped onto them using several different types of no
 ### [Simple Animations](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Particle/AVFXParticleSimple.cs)
 Sometimes, a particle does not require complex animations, and can use the `SimpleAnimations` node instead (in order for it to work, the `SimpleAnimationsEnabled`([here](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Particle/AVFXParticle.cs#L47]) attribute must be set to `True`. This is often used for `Powder` particles, which often have very basic animations due to their size and number.
 
-### Textures
+### Particle Textures
+There are several types of texture nodes which can be applied to a particle. Most texture nodes will have a `TextureIndex`. This determines which texture will be used as a color, normal map, etc. `TextureColor1` is especially important as it has `MaskTextureIndex`, which determines which parts of the particle will be transparent.
 
-### UV Sets
+Most texture nodes will also have a `UVSetIndex` (UVSets are discussed later). For more information on how textures works, see [this page](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Textures-and-Colors)
 
-## Effector
+### [UV Sets](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Particle/AVFXParticleUVSet.cs)
+UV Sets are contained within particles, and is used to manipulate textures. This primarily involves scaling, rotating, and offsetting a texture. For example, most aura or fire vfxs will use a UV Set to animate a texture so that it "scrolls" across the particle, creating the illusion of a moving flame or energy aura.
+
+## [Effector](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Effector/AVFXEffector.cs)
+Effectors apply miscellaneous effects to emitters, particles, or the camera.
+
+There are several types of effectors:
+* Point light
+* Directional light
+* Radial Blur
+* Black hole
+* Camera quake (if you've ever been annoyed by the screen shake from Holy, this is why)
 
 ## Binder
 
