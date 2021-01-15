@@ -22,7 +22,7 @@ A timeline consists of a list of items, and a list of clips. Items represent the
 Clips must be triggered from items using the `ClipNumber` parameter. Usually, items which trigger clips will have `EmitterIndex = -1`. Items are also where emitters are attached to binders and effectors using `BinderIndex`, `EmitterIndex`, and `EffectorIndex`. Items which were originally used for a cutscene or background will usually have `BinderIndex = -1`, which will cause them to not be rendered on player characters, so creating a binder and setting `BinderIndex = 0` can fix this.
 
 ## [Emitter](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Emitter/AVFXEmitter.cs)
-Emitters, as their name suggests, emit objects (either other emitters, or particles). They are triggered through timeline items, and can be moved in 3D space just like any other object. Unlike particles, emitters themselves are not visible.
+Emitters, as their name suggests, emit objects (either other emitters, or particles). They are triggered through timeline items, and can be moved in 3D space just like any other object. Unlike particles, emitters themselves are not visible. Emitters can also trigger a sound to play.
 
 When an emitter creates another object, it can influence the properties of its child (such as color, scale, or position). Whether or not an emitter will influence its children is determined by parameters such as `InfluenceCoordScale`.
 
@@ -78,8 +78,18 @@ There are several types of effectors:
 * Black hole
 * Camera quake (if you've ever been annoyed by the screen shake from Holy, this is why)
 
-## Binder
+## [Binder](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Binder/AVFXBinder.cs)
+Binders determine where a vfx should be created, and its tracking behavior (should it follow a moving character).
 
-## Texture
+There are several types of binders:
+* Point (the most common, attach to a character, for example)
+* Camera
+* Spline
+* Linear
 
-## Model
+Binders can be attached to caster or target, and have several "property" fields. Properties have the attribute `BinderPointId`, which allows a vfx to be bound to a specific point on a model (such as at the hilt of a sword).
+
+## [Texture](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Texture/AVFXTexture.cs)
+Textures are simple paths to `.atex` files within the game, and are used in the texture nodes of particles.
+
+## [Model](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Model/AVFXModel.cs)
