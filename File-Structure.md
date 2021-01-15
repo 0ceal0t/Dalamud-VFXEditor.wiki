@@ -93,3 +93,6 @@ Binders can be attached to caster or target, and have several "property" fields.
 Textures are simple paths to `.atex` files within the game, and are used in the texture nodes of particles.
 
 ## [Model](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/AVFXLib/Models/Model/AVFXModel.cs)
+Models are relatively straightforward, and contain vertices and index lists just like any other model within the game (more information [here](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Models)).
+
+However, some models also have emitter vertices. These are used by `Model` emitters to determine where to emit from and in which order. An example is an emitter which emits particles from each corner of a cube.
