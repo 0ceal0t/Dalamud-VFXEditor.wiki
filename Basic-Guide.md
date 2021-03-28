@@ -31,7 +31,7 @@ TODO: image
 ```
 
 ### Help, it's not showing up!
-Certain VFXs are "static," meaning that they show up at a fixed position and don't move (thing floor AOEs), while others are "actor" VFXs, meaning that they follow around a mob or player and are attached to them (think a weapon VFX).
+Certain VFXs are "static," meaning that they show up at a fixed position and don't move (like floor AOEs), while others are "actor" VFXs, meaning that they follow around a mob or player and are attached to them (like a weapon VFX).
 
 If you replace an "actor" VFX with a "static" one, it will not show up, since the game is expecting an "actor" VFX. You can fix this by adding a new binder
 
@@ -55,7 +55,22 @@ TODO: image
 Unfortunately, this isn't really possible. The best solution is to replace it with a VFX which is nearly invisible. `` is usually a good choice.
 
 ## Removing Part of a VFX
+In order to remove a part of a VFX, you will either need to stop an emitter or particle from being spawned. Emitters are created from timelines and other emitters, while particles are only created from emitters. This will likely be a lot of trial-and-error.
+
+```
+TODO: image
+```
 
 ## Changing a VFX Texture
+This currently isn't supported in VFXEditor, and you will need to use something like TexTools.
+
+```
+TODO: image
+```
 
 ## Changing a VFX Model
+VFXEditor uses the `GLTF` format, which you can import and export using your preferred program (Blender, Maya, etc.).
+
+```
+TODO: image
+```
