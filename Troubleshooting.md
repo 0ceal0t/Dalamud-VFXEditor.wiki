@@ -2,11 +2,14 @@
 2. Open the Dalamud log using `/xllog`
 3. Open the UI using `/vfxedit`
 4. As a "Source", select "Edge of Shadow" then "VFX3"
-<img src="https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/trouble/trouble2.PNG?raw=true" width="600px">
+
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/trouble/trouble2.PNG?raw=true)
 
 5. As a "Replace", select "Aspected Benefic" then "VFX0"
-<img src="https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/trouble/trouble3.PNG?raw=true" width="600px">
+
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/trouble/trouble3.PNG?raw=true)
 
 6. Press "Update"
 7. Cast Aspected Benefic on yourself, and check the log for any irregular output
-<img src="https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/trouble/trouble5.PNG?raw=true" width="600px">
+
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/trouble/trouble5.PNG?raw=true)
