@@ -54,7 +54,11 @@ TODO: image
 ```
 
 ## Hiding a VFX
-Unfortunately, this isn't really possible. The best solution is to replace it with a VFX which is nearly invisible. `` is usually a good choice.
+The best solution is to replace it with a VFX which is completely or nearly invisible. `vfx/common/eff/cmma_shoot1c.avfx` is usually a good choice, or you can just create a "NEW" VFX which will be completely empty.
+
+```
+TODO: image
+```
 
 ## Removing Part of a VFX
 In order to remove a part of a VFX, you will either need to stop an emitter or particle from being spawned. Emitters are created from timelines and other emitters, while particles are only created from emitters. This will likely be a lot of trial-and-error.
