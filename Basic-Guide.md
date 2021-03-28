@@ -1,3 +1,5 @@
+This is a basic guide to some common modifications people make with VFXEditor. If you have any problems or questions, please open an [Issue](https://github.com/0ceal0t/Dalamud-VFXEditor/issues). Thank you!
+
 ## Finding a VFX
 There are many ways to find a specific VFX, and it depends on its origin. For most, you will be able to find them in the VFXselection menu under one of the tabs.
 
