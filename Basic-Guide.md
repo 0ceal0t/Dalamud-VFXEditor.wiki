@@ -2,13 +2,13 @@ This is a basic guide to some common modifications you can make with VFXEditor. 
 
 ## Glossary
 - [Finding a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#finding-a-vfx)
-- Replacing One VFX With Another
-  - Help, It's not Showing Up!
-- Hiding a VFX
-- Removing Part of a VFX
-- Merging Two VFXs
-- Changing a VFX Texture
-- Changing a VFX Model
+- [Replacing One VFX With Another](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#replacing-one-vfx-with-another)
+  - [Help, It's not Showing Up!](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#help-its-not-showing-up)
+- [Hiding a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#hiding-a-vfx)
+- [Removing Part of a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#removing-part-of-a-vfx)
+- [Merging Two VFXs](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#merging-two-vfxs)
+- [Changing a VFX Texture](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#changing-a-vfx-texture)
+- [Changing a VFX Model](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#changing-a-vfx-model)
 
 ## Finding a VFX
 There are many ways to find a specific VFX, and it depends on its category. For most, you will be able to find them in the VFX selection under the "Game" tab. The categories include:
