@@ -3,6 +3,10 @@ This is a basic guide to some common modifications you can make with VFXEditor. 
 ## Glossary
 - Finding a VFX
 - Replacing a VFX
+  - Help, It's not Showing Up!
+- Hiding a VFX
+- Removing Part of a VFX
+- Merging Two VFXs
 
 ## Finding a VFX
 There are many ways to find a specific VFX, and it depends on its category. For most, you will be able to find them in the VFX selection under the "Game" tab. The categories include:
@@ -14,11 +18,14 @@ There are many ways to find a specific VFX, and it depends on its category. For 
 - NPC: miscellaneous VFXs associated with NPS. This is based on a list manually put together by member of the CMTools team
 - Emote: VFXs triggered by performing an emote
 - Gimmick: special fight VFXs, such as the Knights of the Round animation
+
 This menu can be found by click on the magnifying glass icons
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/select_menu.PNG?raw=true)
 
-Otherwise, you can use the live overlay, which will display a live view of active VFXs. **NOTE: you may have to reload the zone you are in for them to show up in the overlay**. This can be opened with the eye icon.
+Otherwise, you can use the live overlay, which will display a live view of active VFXs. **NOTE: you may have to reload the zone you are in for them to show up in the overlay**. 
+
+This view can be toggled with the eye icon in the upper-right corner
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/live_overlay.PNG?raw=true)
 
@@ -29,27 +36,23 @@ In order to have VFX **A** appear instead of VFX **B**, select **A** as "Data So
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/replace_vfx_with_another.PNG?raw=true)
 
-Note that this is only temporary, and if you want the change to be permanent, you will need to export it as a TexTools or Penumbra mod.
+Note that this is only temporary, and if you want the change to be permanent, you will need to export it as a TexTools or Penumbra mod. This can be done by clicking the "Save" icon
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/export_replace_vfx.PNG?raw=true)
 
 ### Help, it's not showing up!
 Certain VFXs are "static," meaning that they show up at a fixed position and don't move (like floor AOEs), while others are "actor" VFXs, meaning that they follow around a mob or player and are attached to them (like a weapon VFX).
 
-If you replace an "actor" VFX with a "static" one, it will not show up, since the game is expecting an "actor" VFX. You can fix this by adding a new binder
+If you replace an "actor" VFX with a "static" one, it will not show up, since the game is expecting an "actor" VFX. You can fix this by adding a new binder in the "Binders" tab, by clicking the "+" icon, then "Create"
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/create_new_binder.PNG?raw=true)
 
-Then setting the timeline to the new binder
+Then changing the `Binder Select` in the "Timelines" tab to your new binder.
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/timeline_select_binder.PNG?raw=true)
 
-If you replace an "static" VFX with an "actor" one, you may need to set the `Binder` parameter in the timelines and emitters to `[NONE]`
-
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/select_no_binder.PNG?raw=true)
-
 ## Hiding a VFX
-The best solution is to replace it with a VFX which is completely or nearly invisible. `vfx/common/eff/cmma_shoot1c.avfx` is usually a good choice, or you can just create a "NEW" VFX which will be completely empty.
+The best solution is to replace it with a VFX which is completely or nearly invisible. `vfx/common/eff/cmma_shoot1c.avfx` is usually a good choice, or you can just create a "NEW" VFX which will be completely empty by clicking the "New File" icon, then "Blank"
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/create_new.PNG?raw=true)
 
@@ -57,6 +60,13 @@ The best solution is to replace it with a VFX which is completely or nearly invi
 In order to remove a part of a VFX, you will either need to stop an emitter or particle from being spawned. Emitters are created from timelines and other emitters, while particles are only created from emitters. This will likely be a lot of trial-and-error.
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/timeline_finding_emitters.PNG?raw=true)
+
+## Merging Two VFXs
+First, open up one of the VFXs, navigate to its timeline, and export it an its dependencies by clicking the "Save" icon, then "Selected + Dependencies." If this VFX has multiple timelines, you will have to do this for each of them.
+
+Next, open up the other VFX, and import each of these files by clicking the "+" icon, then "Import"
+
+Finally, navigate to the "Scheduler" tab, create a new "Item," and set the "Target Timeline" to the newly imported timeline. Again, if you have imported multiple timelines, you will need to create an item for each of them.
 
 ## Changing a VFX Texture
 This currently isn't supported in VFXEditor, and you will need to use something like TexTools.
