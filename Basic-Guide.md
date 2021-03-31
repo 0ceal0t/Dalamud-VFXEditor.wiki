@@ -21,7 +21,7 @@ There are many ways to find a specific VFX, and it depends on its category. For 
 
 This menu can be found by click on the magnifying glass icons
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/select_menu.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/select_icon.PNG?raw=true)
 
 Otherwise, you can use the live overlay, which will display a live view of active VFXs. **NOTE: you may have to reload the zone you are in for them to show up in the overlay**. 
 
@@ -38,7 +38,7 @@ In order to have VFX **A** appear instead of VFX **B**, select **A** as "Data So
 
 Note that this is only temporary, and if you want the change to be permanent, you will need to export it as a TexTools or Penumbra mod. This can be done by clicking the "Save" icon
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/export_replace_vfx.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/export_icon.PNG?raw=true)
 
 ### Help, it's not showing up!
 Certain VFXs are "static," meaning that they show up at a fixed position and don't move (like floor AOEs), while others are "actor" VFXs, meaning that they follow around a mob or player and are attached to them (like a weapon VFX).
@@ -64,9 +64,15 @@ In order to remove a part of a VFX, you will either need to stop an emitter or p
 ## Merging Two VFXs
 First, open up one of the VFXs, navigate to its timeline, and export it an its dependencies by clicking the "Save" icon, then "Selected + Dependencies." If this VFX has multiple timelines, you will have to do this for each of them.
 
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/export_deps.PNG?raw=true)
+
 Next, open up the other VFX, and import each of these files by clicking the "+" icon, then "Import"
 
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/import_deps.PNG?raw=true)
+
 Finally, navigate to the "Scheduler" tab, create a new "Item," and set the "Target Timeline" to the newly imported timeline. Again, if you have imported multiple timelines, you will need to create an item for each of them.
+
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/sched_deps.PNG?raw=true)
 
 ## Changing a VFX Texture
 Navigate to the "Textures" tab, select your desired texture, then click "Import." The following image types are currently supported:
@@ -76,6 +82,8 @@ Navigate to the "Textures" tab, select your desired texture, then click "Import.
 - A8 DDS
 
 Note that in order to export your texture changes, you must use a TexTools or Penumbra mod. Texture replacements are not reflected when just saving at an `avfx` file.
+
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/concern_tex.PNG?raw=true)
 
 ## Changing a VFX Model
 VFXEditor uses the `GLTF` format, which you can import and export using your preferred program (Blender, Maya, etc.). The "Import" and "Export" options can be found in the "Models" tab.
