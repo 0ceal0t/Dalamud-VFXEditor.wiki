@@ -1,16 +1,28 @@
 This is a basic guide to some common modifications you can make with VFXEditor. If you have any problems or questions, please open an [Issue](https://github.com/0ceal0t/Dalamud-VFXEditor/issues). Thank you!
 
+## Glossary
+- Finding a VFX
+- Replacing a VFX
+
 ## Finding a VFX
-There are many ways to find a specific VFX, and it depends on its origin. For most, you will be able to find them in the VFX selection menu under one of the tabs.
+There are many ways to find a specific VFX, and it depends on its category. For most, you will be able to find them in the VFX selection under the "Game" tab. The categories include:
+- Item: weapon glow effects
+- Status: VFX for buffs and debuffs
+- Action: VFXs triggered by skills and other actions
+- Non-Player Actions: same as "Action," but used by non-player, such as boss attacks
+- Zone: VFXs specific to an in-game region, such as a background or weather effect
+- NPC: miscellaneous VFXs associated with NPS. This is based on a list manually put together by member of the CMTools team
+- Emote: VFXs triggered by performing an emote
+- Gimmick: special fight VFXs, such as the Knights of the Round animation
+This menu can be found by click on the magnifying glass icons
+
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/select_menu.PNG?raw=true)
 
-Otherwise, you can use the live overlay, which will display a live view of active VFXs. **NOTE: you may have to reload the zone you are in for them to show up in the overlay**
+Otherwise, you can use the live overlay, which will display a live view of active VFXs. **NOTE: you may have to reload the zone you are in for them to show up in the overlay**. This can be opened with the eye icon.
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/live_overlay.PNG?raw=true)
 
-If all else fails, you can enable "Log All Files" and comb through `dalamud.txt` directly (located in `%appdata%\XIVLauncher\addon\`)
-
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/log_all_files.PNG?raw=true)
+If all else fails, you can enable "Log All Files" in the "Settings" tab and comb through `dalamud.txt` directly (located in `%appdata%\XIVLauncher\addon\`)
 
 ## Replacing one VFX with Another
 In order to have VFX **A** appear instead of VFX **B**, select **A** as "Data Source" and **B** as "Preview On," Then Click "UPDATE."
