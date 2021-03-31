@@ -69,11 +69,15 @@ Next, open up the other VFX, and import each of these files by clicking the "+" 
 Finally, navigate to the "Scheduler" tab, create a new "Item," and set the "Target Timeline" to the newly imported timeline. Again, if you have imported multiple timelines, you will need to create an item for each of them.
 
 ## Changing a VFX Texture
-This currently isn't supported in VFXEditor, and you will need to use something like TexTools.
+Navigate to the "Textures" tab, select your desired texture, then click "Import." The following image types are currently supported:
+- PNG
+- DXT1 DDS
+- DXT5 DDS
+- A8 DDS
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/texture_replacement_textools.PNG?raw=true)
+Note that in order to export your texture changes, you must use a TexTools or Penumbra mod. Texture replacements are not reflected when just saving at an `avfx` file.
 
 ## Changing a VFX Model
-VFXEditor uses the `GLTF` format, which you can import and export using your preferred program (Blender, Maya, etc.).
+VFXEditor uses the `GLTF` format, which you can import and export using your preferred program (Blender, Maya, etc.). The "Import" and "Export" options can be found in the "Models" tab.
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/model_import_export.PNG?raw=true)
