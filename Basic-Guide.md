@@ -1,12 +1,14 @@
 This is a basic guide to some common modifications you can make with VFXEditor. If you have any problems or questions, please open an [Issue](https://github.com/0ceal0t/Dalamud-VFXEditor/issues). Thank you!
 
 ## Glossary
-- Finding a VFX
-- Replacing a VFX
+- [Finding a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#finding-a-vfx)
+- Replacing One VFX With Another
   - Help, It's not Showing Up!
 - Hiding a VFX
 - Removing Part of a VFX
 - Merging Two VFXs
+- Changing a VFX Texture
+- Changing a VFX Model
 
 ## Finding a VFX
 There are many ways to find a specific VFX, and it depends on its category. For most, you will be able to find them in the VFX selection under the "Game" tab. The categories include:
@@ -31,7 +33,7 @@ This view can be toggled with the eye icon in the upper-right corner
 
 If all else fails, you can enable "Log All Files" in the "Settings" tab and comb through `dalamud.txt` directly (located in `%appdata%\XIVLauncher\addon\`)
 
-## Replacing one VFX with Another
+## Replacing One VFX With Another
 In order to have VFX **A** appear instead of VFX **B**, select **A** as "Data Source" and **B** as "Preview On," Then Click "UPDATE."
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/replace_vfx_with_another.PNG?raw=true)
@@ -40,7 +42,7 @@ Note that this is only temporary, and if you want the change to be permanent, yo
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/export_icon.PNG?raw=true)
 
-### Help, it's not showing up!
+### Help, it's Not Showing Up!
 Certain VFXs are "static," meaning that they show up at a fixed position and don't move (like floor AOEs), while others are "actor" VFXs, meaning that they follow around a mob or player and are attached to them (like a weapon VFX).
 
 If you replace an "actor" VFX with a "static" one, it will not show up, since the game is expecting an "actor" VFX. You can fix this by adding a new binder in the "Binders" tab, by clicking the "+" icon, then "Create"
