@@ -21,7 +21,7 @@ There are many ways to find a specific VFX, and it depends on its category. For 
 - Emote: VFXs triggered by performing an emote
 - Gimmick: special fight VFXs, such as the Knights of the Round animation
 
-This menu can be found by click on the magnifying glass icons
+This menu can be found by clicking on the magnifying glass icons
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/select_icon.PNG?raw=true)
 
