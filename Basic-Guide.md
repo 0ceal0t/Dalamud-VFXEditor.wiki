@@ -79,7 +79,7 @@ Navigate to the "Textures" tab, select your desired texture, then click "Import.
 
 **THE DIMENSIONS OF IMPORTED IMAGES MUST BE POWERS OF 2!**
 
-Note that in order to export your texture changes, you must use a TexTools or Penumbra mod. Texture replacements are not reflected when just saving at an `avfx` file.
+Note that in order to export your texture changes, you must use a TexTools or Penumbra mod. Texture replacements are not reflected when just saving as an `avfx` file.
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/concern_tex.PNG?raw=true)
 
