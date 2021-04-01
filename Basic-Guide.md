@@ -5,7 +5,6 @@ This is a basic guide to some common modifications you can make with VFXEditor. 
 - [Replacing One VFX With Another](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#replacing-one-vfx-with-another)
   - [Help, It's not Showing Up!](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#help-its-not-showing-up)
 - [Hiding a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#hiding-a-vfx)
-- [Removing Part of a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#removing-part-of-a-vfx)
 - [Merging Two VFXs](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#merging-two-vfxs)
 - [Changing a VFX Texture](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#changing-a-vfx-texture)
 - [Changing a VFX Model](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#changing-a-vfx-model)
@@ -57,11 +56,6 @@ Then changing the `Binder Select` in the "Timelines" tab to your new binder.
 The best solution is to replace it with a VFX which is completely or nearly invisible. `vfx/common/eff/cmma_shoot1c.avfx` is usually a good choice, or you can just create a "NEW" VFX which will be completely empty by clicking the "New File" icon, then "Blank"
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/create_new.PNG?raw=true)
-
-## Removing Part of a VFX
-In order to remove a part of a VFX, you will either need to stop an emitter or particle from being spawned. Emitters are created from timelines and other emitters, while particles are only created from emitters. This will likely be a lot of trial-and-error.
-
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/timeline_finding_emitters.PNG?raw=true)
 
 ## Merging Two VFXs
 First, open up one of the VFXs, navigate to its timeline, and export it an its dependencies by clicking the "Save" icon, then "Selected + Dependencies." If this VFX has multiple timelines, you will have to do this for each of them.
