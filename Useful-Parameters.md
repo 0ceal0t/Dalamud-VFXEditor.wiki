@@ -1,4 +1,4 @@
-Just a list of somewhat useful parameters I've found while digging through VFXs
+Just a incomplete list of somewhat useful parameters I've found while digging through VFXs
 
 ## General
 
