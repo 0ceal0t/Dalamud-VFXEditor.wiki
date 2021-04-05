@@ -19,4 +19,4 @@ Pretty self-explanatory, makes it so a Binder is based on the current target.
 ## Particle
 
 ### Type > Disc
-The simplest way to make a ring, with no need to make or find a model. You can also adjust (or even animate) the "Data > Angle" to make it a partial ring.
+The simplest way to make a ring, with no need to make or find a model. You can also adjust (or even animate) the `Data > Angle` to make it a partial ring. You'll also find all kinds of useful parameters, like radius or edge color in `Data`
