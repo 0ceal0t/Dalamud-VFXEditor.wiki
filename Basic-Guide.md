@@ -87,3 +87,11 @@ Note that in order to export your texture changes, you must use a TexTools or Pe
 VFXEditor uses the `GLTF` format, which you can import and export using your preferred program (Blender, Maya, etc.). The "Import" and "Export" options can be found in the "Models" tab.
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/model_import_export.PNG?raw=true)
+
+If you are making a model to import into a VFX, make sure that it is comprised of only 1 mesh, and that it has 2 UV maps
+
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/blender_uv.PNG?raw=true)
+
+Also, hen exporting from your 3D Editor (once again using Blender as an example), make sure to do so as a `gLTF Embedded` with the `.gltf` extension. Also make sure the UVs, Normals, Tangents, and Vertex Colors are all being exported
+
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/blender_export.PNG?raw=true)
