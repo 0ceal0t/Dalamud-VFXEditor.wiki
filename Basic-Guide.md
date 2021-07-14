@@ -10,7 +10,9 @@ This is a basic guide to some common modifications you can make with VFXEditor. 
 - [Changing a VFX Model](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Basic-Guide#changing-a-vfx-model)
 
 ## Finding a VFX
-There are many ways to find a specific VFX, and it depends on its category. For most, you will be able to find them in the VFX selection under the "Game" tab. The categories include:
+There are many ways to find a specific VFX, and it depends on its category. For most, you will be able to find them in the VFX selection under the "Game" tab. **This menu can be found by clicking on the magnifying glass icon**
+
+The categories include:
 - Item: weapon glow effects
 - Status: VFX for buffs and debuffs
 - Action: VFXs triggered by skills and other actions
@@ -19,10 +21,6 @@ There are many ways to find a specific VFX, and it depends on its category. For 
 - NPC: miscellaneous VFXs associated with NPS. This is based on a list manually put together by member of the CMTools team
 - Emote: VFXs triggered by performing an emote
 - Gimmick: special fight VFXs, such as the Knights of the Round animation
-
-This menu can be found by clicking on the magnifying glass icons
-
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/select_icon.PNG?raw=true)
 
 Otherwise, you can use the live overlay, which will display a live view of active VFXs. **NOTE: you may have to reload the zone you are in for them to show up in the overlay**. 
 
@@ -58,17 +56,11 @@ The best solution is to replace it with a VFX which is completely or nearly invi
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/create_new.PNG?raw=true)
 
 ## Merging Two VFXs
-First, open up one of the VFXs, navigate to its timeline, and export it an its dependencies by clicking the "Save" icon, then "Selected + Dependencies." If this VFX has multiple timelines, you will have to do this for each of them.
+Begin by exporting the timelines of one of the VFXs. Make sure that "Export dependencies" is checked. If this VFX has multiple times, you will need to export each of them separately.
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/export_deps.PNG?raw=true)
+Then, open up the other VFX, navigate to the timelines tab, and import each of the previously exported timelines.
 
-Next, open up the other VFX, and import each of these files by clicking the "+" icon, then "Import"
-
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/import_deps.PNG?raw=true)
-
-Finally, navigate to the "Scheduler" tab, create a new "Item," and set the "Target Timeline" to the newly imported timeline. Again, if you have imported multiple timelines, you will need to create an item for each of them.
-
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/sched_deps.PNG?raw=true)
+Then, navigate to the scheduler, and create new items for the imported timelines
 
 ## Changing a VFX Texture
 Navigate to the "Textures" tab, select your desired texture, then click "Import." The following image types are currently supported:
