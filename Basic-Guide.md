@@ -58,9 +58,15 @@ The best solution is to replace it with a VFX which is completely or nearly invi
 ## Merging Two VFXs
 Begin by exporting the timelines of one of the VFXs. Make sure that "Export dependencies" is checked. If this VFX has multiple times, you will need to export each of them separately.
 
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/export_deps.PNG?raw=true)
+
 Then, open up the other VFX, navigate to the timelines tab, and import each of the previously exported timelines.
 
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/import_deps.PNG?raw=true)
+
 Then, navigate to the scheduler, and create new items for the imported timelines
+
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/sched_deps.PNG?raw=true)
 
 ## Changing a VFX Texture
 Navigate to the "Textures" tab, select your desired texture, then click "Import." The following image types are currently supported:
