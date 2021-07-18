@@ -56,11 +56,11 @@ The best solution is to replace it with a VFX which is completely or nearly invi
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/create_new.PNG?raw=true)
 
 ## Merging Two VFXs
-Begin by exporting the timelines of one of the VFXs. Make sure that "Export dependencies" is checked. If this VFX has multiple times, you will need to export each of them separately.
+Begin by exporting the timelines of one of the VFXs. Make sure that "Export dependencies" is checked. Make sure the checkboxes for all of the timelines are selected.
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/export_deps.PNG?raw=true)
 
-Then, open up the other VFX, navigate to the timelines tab, and import each of the previously exported timelines.
+Then, open up the other VFX, navigate to the timelines tab, and import the file you exported in the previous step.
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/import_deps.PNG?raw=true)
 
