@@ -26,47 +26,47 @@ Otherwise, you can use the live overlay, which will display a live view of activ
 
 This view can be toggled with the eye icon in the upper-right corner
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/live_overlay.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/live_overlay.PNG?raw=true)
 
 If all else fails, you can enable "Log All Files" in the "Settings" tab and comb through `dalamud.txt` directly (located in `%appdata%\XIVLauncher\addon\`)
 
 ## Replacing One VFX With Another
 In order to have VFX **A** appear instead of VFX **B**, select **A** as "Data Source" and **B** as "Preview On," Then Click "UPDATE."
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/replace_vfx_with_another.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/replace_vfx_with_another.PNG?raw=true)
 
 Note that this is only temporary, and if you want the change to be permanent, you will need to export it as a TexTools or Penumbra mod. This can be done by clicking the "Save" icon
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/export_icon.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/export_icon.PNG?raw=true)
 
 ### Help, it's Not Showing Up!
 Certain VFXs are "static," meaning that they show up at a fixed position and don't move (like floor AOEs), while others are "actor" VFXs, meaning that they follow around a mob or player and are attached to them (like a weapon VFX).
 
 If you replace an "actor" VFX with a "static" one, it will not show up, since the game is expecting an "actor" VFX. You can fix this by adding a new binder in the "Binders" tab, by clicking the "+" icon, then "Create"
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/create_new_binder.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/create_new_binder.PNG?raw=true)
 
 Then changing the `Binder Select` in the "Timelines" tab to your new binder.
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/timeline_select_binder.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/timeline_select_binder.PNG?raw=true)
 
 ## Hiding a VFX
 The best solution is to replace it with a VFX which is completely or nearly invisible. `vfx/common/eff/cmma_shoot1c.avfx` is usually a good choice, or you can just create a "NEW" VFX which will be completely empty by clicking the "New File" icon, then "Blank"
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/create_new.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/create_new.PNG?raw=true)
 
 ## Merging Two VFXs
 Begin by exporting the timelines of one of the VFXs. Make sure that "Export dependencies" is checked. Make sure the checkboxes for all of the timelines are selected.
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/export_deps.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/export_deps.PNG?raw=true)
 
 Then, open up the other VFX, navigate to the timelines tab, and import the file you exported in the previous step.
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/import_deps.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/import_deps.PNG?raw=true)
 
 Then, navigate to the scheduler, and create new items for the imported timelines
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/sched_deps.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/sched_deps.PNG?raw=true)
 
 ## Changing a VFX Texture
 Navigate to the "Textures" tab, select your desired texture, then click "Import." The following image types are currently supported:
@@ -79,17 +79,17 @@ Navigate to the "Textures" tab, select your desired texture, then click "Import.
 
 Note that in order to export your texture changes, you must use a TexTools or Penumbra mod. Texture replacements are not reflected when just saving as an `avfx` file.
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/concern_tex.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/concern_tex.PNG?raw=true)
 
 ## Changing a VFX Model
 VFXEditor uses the `GLTF` format, which you can import and export using your preferred program (Blender, Maya, etc.). The "Import" and "Export" options can be found in the "Models" tab.
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/model_import_export.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/model_import_export.PNG?raw=true)
 
 If you are making a model to import into a VFX, make sure that it is comprised of only 1 mesh, and that it has 2 UV maps
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/blender_uv.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/blender_uv.PNG?raw=true)
 
 Also, when exporting from your 3D Editor (once again using Blender as an example), make sure to do so as a `gLTF Embedded` with the `.gltf` extension. Also make sure the UVs, Normals, Tangents, and Vertex Colors are all being exported
 
-![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/docs/basic/blender_export.PNG?raw=true)
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/blender_export.PNG?raw=true)
