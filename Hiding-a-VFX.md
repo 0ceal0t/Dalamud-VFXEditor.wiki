@@ -1,0 +1,1 @@
+In order to hide a VFX, select `Templates > NEW`, and the target VFX as "Preview On"
