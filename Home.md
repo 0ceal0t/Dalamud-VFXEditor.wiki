@@ -3,6 +3,7 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 # Guides
 - Finding a VFX
 - Modifying or replacing a VFX
+- Workspaces and documents
 - Hiding a VFX
 - Merging VFXs
 - Replacing textures and models
