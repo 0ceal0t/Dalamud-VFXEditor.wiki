@@ -8,6 +8,10 @@ Select the VFX you wish to modify in both the "Data Source" and "Preview On" fie
 
 Select the new VFX in the "Data Source" field, and the one you wish to replace in the "Preview On" field.
 
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/raw/main/assets/basic/replace_vfx_with_another.PNG?raw=true)
+
 # Exporting your Changes
 
 The changes you make with VFXEditor are temporary. In order to make them permanent, you will need to export them as a Textools or Penumbra mod. This can be done by clicking the save icon.
+
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/raw/main/assets/basic/export_icon.PNG?raw=true)
