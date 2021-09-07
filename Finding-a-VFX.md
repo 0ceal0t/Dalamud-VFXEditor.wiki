@@ -10,6 +10,8 @@ Once you've found it, click "Select". You can also spawn the VFX in order to ver
 
 Click on the eye icon to toggle the VFX overlay. This will show the paths to any effects which are currently spawned in the world. Note that you may need to rezone in order for it to detect certain VFXs such as static light sources or background effects.
 
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/raw/main/assets/basic/live_overlay.PNG?raw=true)
+
 # Using the Log
 
 If all else fails, you can enable "Log all files" in the settings dialog, then check the log using the `/xllog` chat command or the `dalamud.log` file located in `%appdata%\XIVLauncher\addon\`
