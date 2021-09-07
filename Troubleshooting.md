@@ -17,6 +17,11 @@ If you replace an "actor" VFX with a "static" one, it will not appear by default
 
 1. Open the "Binders" tab
 2. Click the plus icon, then "Create"
+
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/raw/main/assets/basic/create_new_binder.PNG?raw=true)
+
 3. Go to the "Timelines" tab
 4. Navigate to the first timeline (named `Timeline #0` by default)
 5. Select the new binder under "Binder Select"
+
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/raw/main/assets/basic/timeline_select_binder.PNG?raw=true)
