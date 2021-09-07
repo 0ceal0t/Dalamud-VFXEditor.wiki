@@ -18,4 +18,8 @@ VFXEditor uses the GLTF format, which you can import and export using your prefe
 
 If you are making a model to import into a VFX, make sure that it is comprised of only 1 mesh, and that it has 2 UV maps
 
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/blender_uv.png?raw=true)
+
 When exporting from your 3D Editor (once again using Blender as an example), make sure to do so as a `gLTF Embedded` with the `.gltf` extension. Also make sure the UVs, Normals, Tangents, and Vertex Colors are all being exported
+
+![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/blender_export.png?raw=true)
