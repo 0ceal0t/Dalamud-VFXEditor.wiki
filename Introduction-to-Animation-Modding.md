@@ -8,3 +8,18 @@
 - `.pap`/Animations - these are triggered by `.tmb` files, and contain that actual bone movements which your character executes. If you want to edit these in programs such as 3DS Max, see [AnimAssist](https://github.com/lmcintyre/AnimAssist)
 - "Modifying a file" - by this, I mean changing a single aspect of a file, while leaving it otherwise intact. For example, making the sound of "Holy" trigger a bit later
 - "Replacing a file" - by this, I mean completely replacing an existing file with another one, such as replacing the "fire" animation with that of "blizzard"
+
+# `.pap` Ids
+Most of the issues which you will run into will probably be related to `.pap` ids. Each animation has a name which starts with `cbbm_`. Only certain `.pap` files get loaded per job, so therefore only certain animations will be available to be triggered through a `.tmb` file.
+
+For example, you cannot trigger the _Bloodspiller_ animation directly from the _Fell Cleave_ timeline, since the _Bloodspiller_ `.pap` is not loaded when you are on Warrior. Therefore, you will need to move that animation onto a file which is loaded while on Warrior (the _Fell Cleave_ `.pap` is the most obvious choice).
+
+> NOTE: `action.pap` is loaded for every job
+
+Also note that multiple animations across different jobs may have the same animation Id. For example, _Heavy Swing_ and _Hard Slash_ (this is just an example, this is not actually true) might have the same id `cbbm_ws_01`. This is ok, since they are never loaded together. However, if you were to replace the _Souleater_ animation with _Heavy Swing_, there may be 2 animations with the id `cbbm_ws_01` (_Hard Slash_ and _Souleater_), which can cause issues.
+
+If this is the case, simply change the names of one of the animations (such as to `cbbm_ws_01_2`). When changing an animation name, it needs to be changed in **3 Places**:
+- The "Name" parameter in the `.pap` file
+- The "Path" parameter of `Animation - PAP Only (C009)` in the `.pap` file
+- The "Path" parameter of `Animation (C010)` in the `.tmb` file
+
