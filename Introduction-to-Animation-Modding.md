@@ -23,3 +23,4 @@ If this is the case, simply change the names of one of the animations (such as t
 - The "Path" parameter of `Animation - PAP Only (C009)` in the `.pap` file
 - The "Path" parameter of `Animation (C010)` in the `.tmb` file
 
+![pap_ids](https://user-images.githubusercontent.com/18051158/142699761-e15572c6-865f-4538-bfd0-4316f4190b5b.PNG)
