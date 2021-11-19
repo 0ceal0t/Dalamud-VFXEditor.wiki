@@ -11,11 +11,11 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 
 # Animation Guides
 - [Introduction to animation modding](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Introduction-to-Animation-Modding) (READ THIS FIRST)
-- Example: Editing animation timing of __Fell Cleave__
-- Example: Using __Fell Cleave__ animation instead of __Bloodspiller__
-- Example: Using __Broil__ animation instead of __Malefic__
-- Example: Replacing entire __Hard Slash__ skill with __Power Slash__
-- Example: Replacing entire __Fire__ skill with __Blizzard__
+- Example: Editing animation timing of _Fell Cleave_
+- Example: Using _Fell Cleave_ animation instead of _Bloodspiller_
+- Example: Using _Broil_ animation instead of _Malefic_
+- Example: Replacing entire _Hard Slash_ skill with _Power Slash_
+- Example: Replacing entire _Fire_ skill with _Blizzard_
 
 # Useful Tools
 * [Godbert](https://github.com/ufx/SaintCoinach/releases) - view data sheets
