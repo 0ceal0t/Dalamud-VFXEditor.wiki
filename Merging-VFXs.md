@@ -1,3 +1,5 @@
+Merging weapon VFXs is a bit different. The [this thread](https://github.com/0ceal0t/Dalamud-VFXEditor/issues/15) for instructions.
+
 # Step 1: Exporting
 1. Select one of the VFXs in the "Data Source" field
 2. Navigate to the "Timelines" tab
