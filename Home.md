@@ -10,7 +10,7 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 - [Troubleshooting](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Troubleshooting)
 
 # Animation Guides
-- Introduction to animation modding (read this first)
+- [Introduction to animation modding](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Introduction-to-Animation-Modding) (READ THIS FIRST)
 - Editing an animation
 - Replacing an animation
 
