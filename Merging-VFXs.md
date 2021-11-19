@@ -16,7 +16,7 @@
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/import_deps.PNG?raw=true)
 
-# Step 3: Cleanup
+# Step 3: Merging
 11. Navigate to the "Schedulers" tab
 12. Create new items for each of the timelines which you imported (Otherwise, they will not be spawned)
 
