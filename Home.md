@@ -21,3 +21,4 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 # Useful Tools
 * [Godbert](https://github.com/ufx/SaintCoinach/releases) - view data sheets
 * [FFXIV Explorer](https://github.com/goaaats/ffxiv-explorer-fork/releases) - examine the game's internal file structure
+* [AnimAssit](https://github.com/lmcintyre/AnimAssist) - edit animations using 3DS Max
