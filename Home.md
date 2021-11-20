@@ -15,8 +15,7 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 - [Example: Using _Fell Cleave_ animation instead of _Bloodspiller_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Using-Fell-Cleave-animation-instead-of-Bloodspiller)
 - [Example: Using _Broil_ animation instead of _Malefic_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Using-Broil-animation-instead-of-Malefic)
 - [Example: Replacing _Fire_ animation with _Fell Cleave_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Replacing-Fire-animation-with-Fell-Cleave)
-- Example: Replacing entire _Hard Slash_ skill with _Power Slash_
-- Example: Replacing entire _Fire_ skill with _Blizzard_
+- [Example: Replacing entire _Hard Slash_ skill with _Power Slash_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Replacing-entire-Hard-Slash-skill-with-Power-Slash)
 
 # Useful Tools
 * [Godbert](https://github.com/ufx/SaintCoinach/releases) - view data sheets
