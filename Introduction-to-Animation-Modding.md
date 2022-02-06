@@ -9,6 +9,9 @@
 - "Modifying a file" - by this, I mean changing a single aspect of a file, while leaving it otherwise intact. For example, making the sound of "Holy" trigger a bit later
 - "Replacing a file" - by this, I mean completely replacing an existing file with another one, such as replacing the "fire" animation with that of "blizzard"
 
+# `.pap` Files and Races
+Some actions have race-specific animations. For example, Hypercharge has a different animation for Lalafell than other races. Keep in mind that you may have to replace these as well.
+
 # `.pap` Ids
 Most of the issues which you will run into will probably be related to `.pap` ids. Each animation has a name which starts with `cbbm_`. Only certain `.pap` files get loaded per job, so therefore only certain animations will be available to be triggered through a `.tmb` file.
 
