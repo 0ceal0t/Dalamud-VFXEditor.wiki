@@ -12,6 +12,14 @@
 # `.pap` Files and Races
 Some actions have race-specific animations. For example, Hypercharge has a different animation for Lalafell than other races. Keep in mind that you may have to replace these as well.
 
+When referring to "generic" animations, I mean the ones tagged as "Midlander Male," since this is considered the default.
+
+If you are replacing, for example, _Bloodspiller_ with _Fell Cleave_ and want to make sure it works on Lalafell, there are several possible situations that could arise:
+1. Neither Bloodspiller nor Fell Cleave have Lalafell-specific animations. In this case, simply replace the generic animations.
+2. Both Bloodspiller and Fell Cleave have Lalafell-specific animations. In this case, make sure to swap those two.
+3. Bloodspiller has a Lalafell-specific animation, while Fell Cleave doesn't. In this case, replace the Bloodspiller Lalafell-specific animation with the Fell Cleave generic one.
+4. Bloodspiller does not have a Lalafell-specific animation, while Fell Cleave does. This is the worst-case scenario, and it may be impossible to make the animation work properly. Your best bet is to replace the Bloodspiller generic animation with the Fell Cleave generic one, and hope that it works.
+
 # `.pap` Ids
 Most of the issues which you will run into will probably be related to `.pap` ids. Each animation has a name which starts with `cbbm_`. Only certain `.pap` files get loaded per job, so therefore only certain animations will be available to be triggered through a `.tmb` file.
 
