@@ -12,6 +12,7 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 
 # Animation Guides
 - [Introduction to animation modding](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Introduction-to-Animation-Modding) (READ THIS FIRST)
+- [Using Facial Expressions](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Using-Facial-Expressions)
 - [Example: Editing animation timing of _Fell Cleave_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Editing-animation-timing-of-Fell-Cleave)
 - [Example: Using _Fell Cleave_ animation instead of _Bloodspiller_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Using-Fell-Cleave-animation-instead-of-Bloodspiller)
 - [Example: Using _Broil_ animation instead of _Malefic_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Using-Broil-animation-instead-of-Malefic)
