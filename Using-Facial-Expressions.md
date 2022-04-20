@@ -11,3 +11,5 @@ However, there are many more expressions than just those in `face.pap`. In order
 These are similar to `face.pap` in that they are bundled sets of facial animations. In this example, the following file lets the animation use the expressions `cfxf_smile_wk` and `cfxf_wink_l`
 
 ![image](https://user-images.githubusercontent.com/18051158/164121215-72ae9f8e-af18-4ee7-a359-b2548f531de6.png)
+
+If you want an animation to be able to use different expressions, you will either need to edit the corresponding face library `.pap`, point to a different face library, or both. Remember that when modifying a face library `.pap`, you will need to do so for all of the relevant races and faces.
