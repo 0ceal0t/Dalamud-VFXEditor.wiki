@@ -9,6 +9,7 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 - [Replacing textures and models](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Replacing-textures-and-models)
 - [Troubleshooting](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Troubleshooting)
 - [Extending a VFX duration](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Extending-a-VFX-Duration)
+- [Adjusting the position of a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Adjusting-the-position-of-a-VFX)
 
 # Animation Guides
 - [Introduction to animation modding](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Introduction-to-Animation-Modding) (READ THIS FIRST)
