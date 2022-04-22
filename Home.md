@@ -12,6 +12,8 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 - [Adjusting the position of a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Adjusting-the-position-of-a-VFX)
 
 # Animation Guides
+[Animation swapping tutorial video](https://www.youtube.com/watch?v=XXlo10TSTWw)
+
 - [Introduction to animation modding](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Introduction-to-Animation-Modding) (READ THIS FIRST)
 - [Using Facial Expressions](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Using-Facial-Expressions)
 - [Example: Editing animation timing of _Fell Cleave_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Editing-animation-timing-of-Fell-Cleave)
