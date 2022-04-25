@@ -2,6 +2,7 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 
 # VFX, Texture, and Model Guides
 - [Finding a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Finding-a-VFX)
+- [Changing the color of a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Changing-the-Color-of-a-VFX)
 - [Modifying or replacing a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Modifying-or-Replacing-a-VFX)
 - [Workspaces and documents](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Workspaces-and-Documents)
 - [Hiding a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Hiding-a-VFX)
