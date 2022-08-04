@@ -25,7 +25,7 @@ When exporting from your 3D Editor (once again using Blender as an example), mak
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/blender_export.png?raw=true)
 
 ## Known issues with Blender exporting
-There are some issues and regressions with the Blender gLTF add-on, and you might need to take the following steps to resolve them. This is using Blender version `3.2.2`.
+There are some issues and regressions with the Blender gLTF add-on, especially relating to vertex colors, and you might need to take the following steps to resolve them. This is using Blender version `3.2.2`.
 
 First, make sure your version of the gLTF add-on is up-to-date. You can find the menu in `Edit > Preferences > Add-ons`. If it is `3.3.17` or above, you can skip updating the add-on.
 
