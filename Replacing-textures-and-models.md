@@ -26,3 +26,21 @@ When exporting from your 3D Editor (once again using Blender as an example), mak
 
 ## Known issues with Blender exporting
 There are some issues and regressions with the Blender gLTF add-on, and you might need to take the following steps to resolve them. This is using Blender version `3.2.2`.
+
+First, make sure your version of the gLTF add-on is up-to-date. You can find the menu in `Edit > Preferences > Add-ons`. If it is `3.3.17` or above, you can skip updating the add-on.
+
+![image](https://user-images.githubusercontent.com/18051158/182936145-5b9a61c0-44b6-413b-b3a9-b6129675ddaa.png)
+
+Otherwise, download a dev build of the addon from [here](https://github.com/KhronosGroup/glTF-Blender-IO).
+
+![image](https://user-images.githubusercontent.com/18051158/182936381-4268165c-8367-4041-be9c-6b218c23a56a.png)
+
+Extract the `.zip` file, then replace Blender's version of the addon with the dev build. This should be done while Blender is closed.
+
+![image](https://user-images.githubusercontent.com/18051158/182936683-1ba83147-8aaa-41fb-a1d1-54fcae145dba.png)
+
+Now that the add-on is updated, you can open Blender. The last remaining step is to add a color attribute. Click on the mesh you want to export, navigate to the mesh settings (the green icon), and press the plus icon next to "Color Attributes". Create a new one named `COLOR_0` (this exact name is **important**) with the settings `Face Corner` and `Byte Color`. The color itself isn't important, and you can change it to whatever you like, or use the vertex paint tool on it.
+
+![image](https://user-images.githubusercontent.com/18051158/182937239-a024a3e4-b6be-4909-b1cc-8ca6ae067642.png)
+
+You can then export the mesh normally.
