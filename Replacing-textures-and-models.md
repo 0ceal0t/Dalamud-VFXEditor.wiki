@@ -20,6 +20,9 @@ If you are making a model to import into a VFX, make sure that it is comprised o
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/blender_uv.png?raw=true)
 
-When exporting from your 3D Editor (once again using Blender as an example), make sure to do so as a `gLTF Embedded` with the `.gltf` extension. Also make sure the UVs, Normals, Tangents, and Vertex Colors are all being exported
+When exporting from your 3D Editor (once again using Blender as an example), make sure to do so as a `gLTF Embedded` with the `.gltf` extension. Also make sure the UVs, Normals, Tangents, and Vertex Colors are all being exported.
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/blender_export.png?raw=true)
+
+## Known issues with Blender exporting
+There are some issues and regressions with the Blender gLTF add-on, and you might need to take the following steps to resolve them. This is using Blender version `3.2.2`.
