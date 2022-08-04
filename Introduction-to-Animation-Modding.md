@@ -1,7 +1,7 @@
 # Before You Start
 - Download the VC++2012 32-bit Redist from [here](https://www.microsoft.com/en-us/download/details.aspx?id=30679#). You need `VSU_4\vcredist_x86.exe` from the link (note that this is only necessary if you intend to use the Import/Export Havok feature)
 - Do **NOT** modify animations which move your character (dashes, jumps, etc.) or mod them onto abilities which don't have them, as this is potentially detectable
-- Be careful about modifying large `.pap` files like `chara/human/c0101/animation/a0001/bt_common/resident/action.pap`. They are large files where the devs dump dozens of animations for every job. Do not replace this file unless you want to crash your game. Only modify it.
+- Be careful about modifying large `.pap` files like `chara/human/c0101/animation/a0001/bt_common/resident/action.pap`. They are large files where the devs dump dozens of animations for every job. Do not replace this file unless you want to crash your game. Only modify it
 
 # Terminology
 - `.tmb`/Timelines - these trigger animations, VFXs, and sounds. This is what is actually referenced when you activate an ability.
