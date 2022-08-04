@@ -8,4 +8,4 @@ The basic flow is copying the items in the timeline however many times you want.
 
 ## Looping Indefinitely
 
- For an example, see `vfx/common/eff/dk10ht_wra0c.avfx` (the warrior beast gauge aura). For this, each of the particles spawned in the timeline need to have an end time of -1 (so the VFX never ends). And the animations graphs need to be set up so that they loop.
+For an example, see `vfx/common/eff/dk10ht_wra0c.avfx` (the warrior beast gauge aura). For this, each of the particles spawned in the timeline need to have an end time of -1 (so the VFX never ends). And the animations graphs need to be set up so that they loop.
