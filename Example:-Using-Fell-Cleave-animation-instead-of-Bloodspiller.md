@@ -2,7 +2,7 @@ Begin by selecting the _Bloodspiller_ `.pap` as "Loaded PAP". This is only so we
 
 ![ex_2_1](https://user-images.githubusercontent.com/18051158/142700216-460d14ed-c88a-4954-b087-8a0020b2826f.PNG)
 
-Next, select _Fell Cleave_ as "Loaded PAP" and _Bloodspiller_ as "PAP Being Replaced"
+Next, select _Fell Cleave_ as "Loaded PAP" and _Bloodspiller_ as "PAP Being Replaced".
 
 Finally, change both the `Name` of the animation, as well as the `Path` of the "Animation - PAP Only (C009)" from `cbbm_ws_s13` to `cbbm_ws_s09` (which we found earlier). This is to make sure our new animation has the same id as the old one.
 
