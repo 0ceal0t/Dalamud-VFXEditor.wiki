@@ -1,5 +1,10 @@
 Welcome to the VFXEditor wiki! For installation instructions, see the [README](https://github.com/0ceal0t/Dalamud-VFXEditor)
 
+# What should I actually be editing?
+- `VFX` only the glows and particle. Does not impact the motion of characters.
+- `PAP` the animations performed by characters in-game.
+- `TMB` controls the `PAP` animations and `VFX` effects. Replace this if you want to replace a skill in it's entirety, without having to replace each of the component effects and animations.
+
 # VFX, Texture, and Model Guides
 - [Finding a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Finding-a-VFX)
 - [Changing the color of a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Changing-the-Color-of-a-VFX)
