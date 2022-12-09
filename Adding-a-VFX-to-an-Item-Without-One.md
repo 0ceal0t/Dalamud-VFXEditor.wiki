@@ -1,5 +1,5 @@
 ## TexTools
-After selecting the item, navigate to "Metadata", change the field labelled "VFX ID" to a value other than `0`, then click "Save" in the top-right corner. Now, you can press "Show Paths" in the TexTools window and use that VFX Path.
+After selecting the item, navigate to "Metadata", change the field labelled "VFX ID" to a value other than `0`, then click "Save" in the top-right corner. Now, you can press "Show Paths" in the TexTools window and use that VFX Path in the "Game Path" tab of the VFXEditor select window.
 
 ![image](https://user-images.githubusercontent.com/18051158/206791727-5a5f2f7f-4d90-4250-944c-a632304f8091.png)
 
@@ -16,3 +16,5 @@ Then, click the "+" button to "Stage" the changes, where you can now change the 
 Penumbra does not reconstruct the new VFX path for you, unlike TexTools, but you can do it yourself using the following formats. Note that all of the placeholders are padded to 4 characters on the left side with zeros. So, `1` would become `0001`.
 - Weapon: `chara/weapon/w{Primary Id}/obj/body/b{Secondary Id}/vfx/eff/vw{Vfx Id}.avfx` (such as `chara/weapon/w0201/obj/body/b0155/vfx/eff/vw0001.avfx`)
 - Armor: `chara/equipment/e{Primary Id}/vfx/eff/ve{Vfx Id}.avfx` (such as `chara/equipment/e0808/vfx/eff/ve0001.avfx`)
+
+You can use this new VFX path in the "Game Path" tab of the VFXEditor select window.
