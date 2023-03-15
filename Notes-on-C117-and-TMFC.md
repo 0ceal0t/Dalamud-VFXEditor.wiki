@@ -13,6 +13,6 @@ The two important sections to note are in the "TMFC" tab, and the `C117` entries
 
 ![image](https://user-images.githubusercontent.com/18051158/225410763-e04650a0-767b-4522-8f1d-0bc7ce725ff6.png)
 
-These should not be modified or remove **EXCEPT** in the following case:
+These should not be modified **EXCEPT** in the following case:
 
 The value of `TMFC ID` in `C117` **MUST** match the Id of the TMFC item. In the pictures above, notice that they are both `25`. The Id of either of them can potentially change if you add or delete elements, so double-check it before updating the file.
