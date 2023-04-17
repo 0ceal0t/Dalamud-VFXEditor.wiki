@@ -32,6 +32,9 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 - [Example: Replacing _Fire_ animation with _Fell Cleave_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Replacing-Fire-animation-with-Fell-Cleave)
 - [Example: Replacing entire _Hard Slash_ skill with _Power Slash_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Replacing-entire-Hard-Slash-skill-with-Power-Slash)
 
+# UI Guides
+- [Notes on ULD editing](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Notes-on-ULD-Editing)
+
 # Useful Tools
 * [Godbert](https://github.com/ufx/SaintCoinach/releases) - view data sheets
 * [FFXIV Explorer](https://github.com/goaaats/ffxiv-explorer-fork/releases) - examine the game's internal file structure
