@@ -23,6 +23,7 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 
 # Animation Guides
 [Animation swapping tutorial video](https://www.youtube.com/watch?v=XXlo10TSTWw)
+[TMB/PAP reference](https://docs.google.com/document/d/1LhsTHO65pu7NcerhvoQBrYtgKyjSPggjx0JurwZVpw4)
 
 - [Introduction to animation modding](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Introduction-to-Animation-Modding) (READ THIS FIRST)
 - [Using Facial Expressions](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Using-Facial-Expressions)
