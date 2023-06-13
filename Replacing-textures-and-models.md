@@ -30,6 +30,14 @@ When exporting from your 3D Editor (once again using Blender as an example), mak
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/blender_export.png?raw=true)
 
+## Troubleshooting
+
+Depending on your mesh, the gLTF addon can have trouble exporting it with tangents. You can check if this is the case by clicking `Window > Show console` in Blender.
+
+You can solve it by apply the [triangulate modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/triangulate.html) to the mesh or using the triangulate tool, as mentioned in this [issue](https://github.com/KhronosGroup/glTF-Blender-IO/issues/172).
+
+![image](https://github.com/0ceal0t/Dalamud-VFXEditor/assets/18051158/0730f82d-39ff-456d-9413-7783008e73fa)
+
 ## Known Issues with old gLTF Addon Versions
 There are some issues and regressions with the Blender gLTF add-on, especially relating to vertex colors, and you might need to take the following steps to resolve them. This is using Blender version `3.2.2`.
 
