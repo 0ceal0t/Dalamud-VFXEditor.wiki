@@ -10,8 +10,6 @@ Navigate to the "Textures" tab, select your desired texture, then click "Import"
 
 > NOTE: THE DIMENSIONS OF IMPORTED IMAGES MUST BE POWERS OF 2!
 
-In order to export your texture changes, you must use a TexTools or Penumbra mod. Texture replacements are not reflected when just saving as an `.avfx` file.
-
 # Models
 
 VFXEditor uses the GLTF format, which you can import and export using your preferred program (Blender, Maya, etc.). The "Import" and "Export" options can be found in the "Models" tab.
@@ -34,7 +32,7 @@ When exporting from your 3D Editor (once again using Blender as an example), mak
 
 Depending on your mesh, the gLTF addon can have trouble exporting it with tangents. You can check if this is the case by clicking `Window > Show console` in Blender.
 
-You can solve it by apply the [triangulate modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/triangulate.html) to the mesh or using the triangulate tool, as mentioned in this [issue](https://github.com/KhronosGroup/glTF-Blender-IO/issues/172).
+You can solve it by apply the [triangulate modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/triangulate.html) to the mesh or using the [triangulate tool](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/face/triangulate_faces.html), as mentioned in this [issue](https://github.com/KhronosGroup/glTF-Blender-IO/issues/172).
 
 ![image](https://github.com/0ceal0t/Dalamud-VFXEditor/assets/18051158/0730f82d-39ff-456d-9413-7783008e73fa)
 
