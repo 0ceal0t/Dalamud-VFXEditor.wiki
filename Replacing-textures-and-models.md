@@ -20,11 +20,17 @@ If you are making a model to import into a VFX, make sure that it is comprised o
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/blender_uv.png?raw=true)
 
+You also need to make sure the model has a color attribute. Click on the mesh you want to export, navigate to the mesh settings (the green icon), and press the plus icon next to "Color Attributes" **if it doesn't have one already**. Create a new one named `COLOR_0` (this exact name is **important**) with the settings `Face Corner` and `Byte Color`. The color itself isn't important, and you can change it to whatever you like, or use the vertex paint tool on it.
+
+![image](https://user-images.githubusercontent.com/18051158/182937239-a024a3e4-b6be-4909-b1cc-8ca6ae067642.png)
+
+## Exporting
+
 When exporting from your 3D Editor (once again using Blender as an example), make sure to do so as a `gLTF Embedded` with the `.gltf` extension. Also make sure the UVs, Normals, Tangents, and Vertex Colors are all being exported.
 
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/blender_export.png?raw=true)
 
-## Known issues with Blender exporting
+## Known Issues with old gLTF Addon Versions
 There are some issues and regressions with the Blender gLTF add-on, especially relating to vertex colors, and you might need to take the following steps to resolve them. This is using Blender version `3.2.2`.
 
 First, make sure your version of the gLTF add-on is up-to-date. You can find the menu in `Edit > Preferences > Add-ons`. If it is `3.3.17` or above, you can skip updating the add-on.
@@ -38,9 +44,3 @@ Otherwise, download a dev build of the addon from [here](https://github.com/Khro
 Extract the `.zip` file, then replace Blender's version of the addon with the dev build. This should be done while Blender is closed.
 
 ![image](https://user-images.githubusercontent.com/18051158/182936683-1ba83147-8aaa-41fb-a1d1-54fcae145dba.png)
-
-Now that the add-on is updated, you can open Blender. The last remaining step is to add a color attribute. Click on the mesh you want to export, navigate to the mesh settings (the green icon), and press the plus icon next to "Color Attributes". Create a new one named `COLOR_0` (this exact name is **important**) with the settings `Face Corner` and `Byte Color`. The color itself isn't important, and you can change it to whatever you like, or use the vertex paint tool on it.
-
-![image](https://user-images.githubusercontent.com/18051158/182937239-a024a3e4-b6be-4909-b1cc-8ca6ae067642.png)
-
-You can then export the mesh normally.
