@@ -25,7 +25,8 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 - [Animation swapping tutorial video](https://www.youtube.com/watch?v=XXlo10TSTWw)
 - **[TMB/PAP reference](https://docs.google.com/document/d/1LhsTHO65pu7NcerhvoQBrYtgKyjSPggjx0JurwZVpw4)** (What the different `CXXX` entries mean) by taco
 - [Introduction to animation modding](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Introduction-to-Animation-Modding) (READ THIS FIRST)
-- [Using Facial Expressions](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Using-Facial-Expressions)
+- [Using facial expressions](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Using-Facial-Expressions)
+- [Using Blender to edit skeletons and animations](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Using-Blender-to-Edit-Skeletons-and-Animations)
 - [Example: Editing animation timing of _Fell Cleave_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Editing-animation-timing-of-Fell-Cleave)
 - [Example: Using _Fell Cleave_ animation instead of _Bloodspiller_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Using-Fell-Cleave-animation-instead-of-Bloodspiller)
 - [Example: Using _Broil_ animation instead of _Malefic_](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Example:-Using-Broil-animation-instead-of-Malefic)
@@ -38,4 +39,4 @@ Welcome to the VFXEditor wiki! For installation instructions, see the [README](h
 # Useful Tools
 * [Godbert](https://github.com/ufx/SaintCoinach/releases) - view data sheets
 * [FFXIV Explorer](https://github.com/goaaats/ffxiv-explorer-fork/releases) - examine the game's internal file structure
-* [AnimAssit](https://github.com/lmcintyre/AnimAssist) - edit animations using 3DS Max
+* [AnimAssist](https://github.com/lmcintyre/AnimAssist) - edit animations using 3DS Max
