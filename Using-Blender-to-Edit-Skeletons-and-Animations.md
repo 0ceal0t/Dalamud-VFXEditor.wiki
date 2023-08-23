@@ -18,4 +18,6 @@ When exporting, select `gLTF Embedded (.gltf)` as the format
 
 # Importing Animations into VFXEditor
 
-When importing a `.pap` animation using a `.gltf`, make sure that the skeleton which is selected matches the actual skeleton which you want to use. For example, if you are importing an IVCS animation, make sure the 3D preview also has the IVCS skeleton, not the "vanilla" one.
+When importing a `.pap` animation using a `.gltf`, make sure that the skeleton which is selected matches the actual skeleton which you want to use. For example, if you are importing an IVCS animation, make sure the 3D preview also has the IVCS skeleton, not the "vanilla" one
+
+![image](https://github.com/0ceal0t/Dalamud-VFXEditor/assets/18051158/f00264d8-e68a-434b-8fe6-483b76ad479f)
