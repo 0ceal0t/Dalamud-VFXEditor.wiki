@@ -18,8 +18,8 @@ Here I have created a new node (renamed to `DogNose`) which I want to appear aft
 
 ![image](https://user-images.githubusercontent.com/18051158/232547520-eacdb893-91fd-4319-b77f-ae88ab37a719.png)
 
-I gave the new node an `Id` of `13`, since this is not being used by any other node in the component. This is important, since the game will sometimes search for specific nodes based on their `Id` in order to modify them, and we don't want to mess that up
+I gave the new node an `Id` of `13`, since this is not being used by any other node in the component. This is important, since the game will sometimes search for specific nodes based on their `Id` in order to modify them, and we don't want to mess that up.
 
-In addition, I dragged it above `CurrencyText` in the list, so that in the actual game it will appear on top of it. Finally, I adjusted the `Next Sibling Id` of `CurrencyText` to point to my new node
+In addition, I dragged it above `CurrencyText` in the list, so that in the actual game it will appear on top of it. Finally, I adjusted the `Next Sibling Id` of `CurrencyText` to point to my new node.
 
 ![image](https://user-images.githubusercontent.com/18051158/232548602-e7ce3b13-a013-4d2b-a901-bf4cb8d4f93c.png)
