@@ -2,7 +2,7 @@
 
 ## Replacing Textures
 
-If you replaced a commonly-used texture (for example, the window background), it may not be updated the next time you open the UI element. This can sometimes happen because another UI element already has the old version of the texture loaded, so the game uses that rather than requesting a new, updated version
+If you replaced a commonly-used texture (for example, the window background), it may not be updated the next time you open the UI element. This can sometimes happen because another UI element already has the old version of the texture loaded, so the game uses that rather than requesting a new, updated version.
 
 You can get around this by using a custom texture path:
 
