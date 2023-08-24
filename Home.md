@@ -1,12 +1,14 @@
 Welcome to the VFXEditor wiki! For installation instructions, see the [README](https://github.com/0ceal0t/Dalamud-VFXEditor)
 
-# What should I actually be editing?
-- `VFX` only the glows and particles. Does not impact the motion of characters.
-- `PAP` the animations performed by characters in-game.
-- `TMB` controls the `PAP` animations and `VFX` effects. Replace this if you want to replace a skill in it's entirety, without having to replace each of the component effects and animations.
-- `SCD` sound files
-- `EID` controls the bind points used to attach VFXs to characters
-- `ULD` defines the layout of UI elements
+| Extension | Description |
+| --- | --- |
+| `.avfx` | VFXs, such as particles and glow effects. Has no impact on a character's motion |
+| `.pap` | The animations performed by a character (such as swinging a weapon, smiling, etc.) |
+| `.tmb` | Timelines for when to trigger VFXs, animations, and sound effects. Edit this if you want to replace a skill in its entirety |
+| `.scd` | Sound files (background music, sound effects) |
+| `.eid` | Controls the bind points used to attach VFXs to character models |
+| `.uld` | Determines the layout of UI elements |
+| `.sklb` | The skeleton used for animations |
 
 # VFX, Texture, and Model Guides
 - [Finding a VFX](https://github.com/0ceal0t/Dalamud-VFXEditor/wiki/Finding-a-VFX)
