@@ -16,6 +16,10 @@ When exporting, select `gLTF Embedded (.gltf)` as the format.
 
 ![image](https://github.com/0ceal0t/Dalamud-VFXEditor/assets/18051158/8fe14704-5bf7-490a-8f0f-2cb562d87728)
 
+When exporting animations, make sure to have the motion in a single action, or select _"Active Actions Merged"_ as the "Animation Mode" when exporting to have Blender do it for you. If you're using NLA tracks instead, make sure to select that instead.
+
+![image](https://github.com/0ceal0t/Dalamud-VFXEditor/assets/18051158/34b5a866-5e6a-4bc5-95c8-e8652a566bd1)
+
 # Importing Animations into VFXEditor
 
 When importing a `.pap` animation using a `.gltf`, make sure that the skeleton which is selected matches the actual skeleton which you want to use. For example, if you are importing an IVCS animation, make sure the 3D preview also has the IVCS skeleton, not the "vanilla" one.
