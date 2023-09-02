@@ -36,6 +36,12 @@ You can solve it by apply the [triangulate modifier](https://docs.blender.org/ma
 
 ![image](https://github.com/0ceal0t/Dalamud-VFXEditor/assets/18051158/0730f82d-39ff-456d-9413-7783008e73fa)
 
+If you are still having issues, try the following:
+- Select the mesh in object mode
+- Enter edit mode (either using the `tab` key or the dropdown in the top-left corner)
+- Select all vertices by pressing `A`
+- Press `M` to open the merge menu, then select "By Distance"
+
 ## Known Issues with old gLTF Addon Versions
 There are some issues and regressions with the Blender gLTF add-on, especially relating to vertex colors, and you might need to take the following steps to resolve them. This is using Blender version `3.2.2`.
 
