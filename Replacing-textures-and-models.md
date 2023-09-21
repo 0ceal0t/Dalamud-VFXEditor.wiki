@@ -30,17 +30,28 @@ When exporting from your 3D Editor (once again using Blender as an example), mak
 
 ## Troubleshooting
 
-Depending on your mesh, the gLTF addon can have trouble exporting it with tangents. You can check if this is the case by clicking `Window > Show console` in Blender.
+Depending on your mesh, the gLTF addon can have trouble exporting it with tangents. This issue can usually be solved by using the [triangulate modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/triangulate.html) on the mesh or using the [triangulate tool](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/face/triangulate_faces.html), as mentioned in this [issue](https://github.com/KhronosGroup/glTF-Blender-IO/issues/172)
 
-You can solve it by apply the [triangulate modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/triangulate.html) to the mesh or using the [triangulate tool](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/face/triangulate_faces.html), as mentioned in this [issue](https://github.com/KhronosGroup/glTF-Blender-IO/issues/172).
+If you are still having issues with exported models, try the following:
+- Make sure the Blender file has only 1 Object (the mesh you are trying to export), and delete any empties
+  - If you have multiple meshes, select them and press `Ctrl+J` to merge them
+- Select all of the vertices (press `A` when in vertex mode), then go to `Mesh > Clean up`
+  - Select "Merge by Distance" and "Delete Loose"
+- Assign all of the vertices to a new vertex group:
+  - Select all of the vertices
+  - Open the vertex group panel (the green inverted triangle)
+  - Press the `+` button, then `Assign`
 
-![image](https://github.com/0ceal0t/Dalamud-VFXEditor/assets/18051158/0730f82d-39ff-456d-9413-7783008e73fa)
+![image](https://github.com/0ceal0t/Dalamud-VFXEditor/assets/18051158/be56f9c8-4241-4576-bb4e-5d15bd24ab95)
 
-If you are still having issues, try the following:
-- Select the mesh in object mode
-- Enter edit mode (either using the `tab` key or the dropdown in the top-left corner)
-- Select all vertices by pressing `A`
-- Press `M` to open the merge menu, then select "By Distance"
+- Create a new "Decimate" modifier, and select the vertex group you just created
+  - Make sure to select "Triangulate"
+
+![image](https://github.com/0ceal0t/Dalamud-VFXEditor/assets/18051158/f1e1b419-acff-4bc2-bc5c-523fe5819f17)
+
+- When exporting using this method, make sure to have "Apply Modifiers" checked
+
+![image](https://github.com/0ceal0t/Dalamud-VFXEditor/assets/18051158/8b8c395f-2d43-4b3f-965e-20975fdf5917)
 
 ## Known Issues with old gLTF Addon Versions
 There are some issues and regressions with the Blender gLTF add-on, especially relating to vertex colors, and you might need to take the following steps to resolve them. This is using Blender version `3.2.2`.
