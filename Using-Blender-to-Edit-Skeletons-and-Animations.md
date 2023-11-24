@@ -14,6 +14,8 @@ FFXIV does not have the concept of bone lengths like Blender does. This means th
 
 When exporting, select `gLTF Embedded (.gltf)` as the format.
 
+> If you are using Blender 4.0, use "gLTF Separate" instead. The only difference is that for animations, you need to make sure to keep the `.gltf` and `.bin` files together when moving or renaming them
+
 ![image](https://github.com/0ceal0t/Dalamud-VFXEditor/assets/18051158/8fe14704-5bf7-490a-8f0f-2cb562d87728)
 
 When exporting animations, make sure to have the motion in a single action, or select _"Active Actions Merged"_ as the "Animation Mode" when exporting to have Blender do it for you. If you're using NLA tracks instead, make sure to select that instead.
