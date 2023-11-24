@@ -26,6 +26,8 @@ You also need to make sure the model has a color attribute. Click on the mesh yo
 
 When exporting from your 3D Editor (once again using Blender as an example), make sure to do so as a `gLTF Embedded` with the `.gltf` extension. Also make sure the UVs, Normals, Tangents, and Vertex Colors are all being exported.
 
+> If you are using Blender 4.0, use "gLTF Separate" instead. The only difference is that for animations, you need to make sure to keep the `.gltf` and `.bin` files together when moving or renaming them
+
 ![](https://github.com/0ceal0t/Dalamud-VFXEditor/blob/main/assets/basic/blender_export.png?raw=true)
 
 ## Troubleshooting
